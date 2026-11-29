@@ -62,7 +62,7 @@ Ao executar o programa, o usuário visualizará o seguinte menu:
 3 - Registrar Saída de Produto
 4 - Sair do Sistema
 ===================================
-Digite a opção desejada:
+Digite a opção desejada: 
 
 ⚙️ Regras de Funcionamento
 
