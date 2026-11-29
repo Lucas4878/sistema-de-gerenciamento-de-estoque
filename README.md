@@ -54,7 +54,6 @@ estoque = {
 
 Ao executar o programa, o usuário visualizará o seguinte menu:
 
-text
 ===================================
       SISTEMA DE ESTOQUE
 ===================================
